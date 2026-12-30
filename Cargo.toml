@@ -1,0 +1,20 @@
+[package]
+name = "oto-os"
+version = "0.4.1"
+edition = "2021"
+license = "MIT"
+description = "HibikiOS: a from-scratch x86_64 music-playback OS (no Linux, no external crates)"
+
+[[bin]]
+name = "oto-os"
+path = "src/main.rs"
+test = false
+bench = false
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = false
+strip = true

@@ -1,0 +1,30 @@
+# Build artifacts and verification output (regenerable)
+/target/
+/build/
+/dist/
+__pycache__/
+*.pyc
+
+# Disk images, firmware and release bundles.
+# Release assets are attached to GitHub Releases, not committed.
+*.img
+*.zip
+*.efi
+*.fd
+
+# Raw QEMU captures (the .png screenshots next to them are committed)
+docs/screenshots/*.ppm
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Your own music stays out of the repository.
+# Only the bundled, self-generated samples are committed
+# (regenerate them with scripts/make-samples.py).
+/music/*
+!/music/サンプル/
+!/music/サンプル/**
+/usb-music/*
+!/usb-music/README.txt
